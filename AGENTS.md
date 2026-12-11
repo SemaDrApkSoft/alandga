@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Website structure
+- Keep the public website at the index route with unique section anchors; the requested single-page navigation must scroll rather than change routes.
+- Keep brand styling in src/styles.css and reusable controls in the existing Button component so visual roles remain consistently themed.
+- The website is presentation-only and uses a mailto contact link; do not imply messages are submitted or stored without a real delivery integration.
