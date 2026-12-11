@@ -130,7 +130,7 @@ function Index() {
       <section id="impact" className="section impact-section" aria-labelledby="impact-title"><div className="site-container">
         <div className="reveal"><Eyebrow>03 / Impact</Eyebrow><div className="section-topline"><h2 id="impact-title" className="section-heading">Not just what we make.<br />What we make possible.</h2><p className="section-description">Our measure of success is simple: the difference<br />knowledge makes in the real world.</p></div></div>
         <div className="impact-grid">{audiences.map(({ title, description }, index) => <div className="impact-item reveal" key={title}><span>0{index + 1}</span><h3>{title}</h3><p>{description}</p></div>)}</div>
-        <div className="counter-strip reveal" aria-label="Impact figures — placeholders, not actual statistics">{[{ value: "00+", label: "Titles published" }, { value: "00", label: "Countries reached" }, { value: "00+", label: "Lives influenced" }].map(({ value, label }) => <div key={label}><span className="counter-value">{value}</span><span className="counter-label">{label}</span><span className="placeholder-label">Placeholder figure</span></div>)}</div>
+        {/* <div className="counter-strip reveal" aria-label="Impact figures — placeholders, not actual statistics">{[{ value: "00+", label: "Titles published" }, { value: "00", label: "Countries reached" }, { value: "00+", label: "Lives influenced" }].map(({ value, label }) => <div key={label}><span className="counter-value">{value}</span><span className="counter-label">{label}</span><span className="placeholder-label">Placeholder figure</span></div>)}</div> */}
       </div></section>
 
       <section id="publishplug" className="section publish-section" aria-labelledby="publishplug-title"><div className="site-container publish-layout">
@@ -140,7 +140,7 @@ function Index() {
         </div><ProductPreview />
       </div></section>
 
-      <section id="contact" className="contact-section" aria-labelledby="contact-title"><div className="site-container contact-inner reveal"><div><Eyebrow>Let’s start a conversation</Eyebrow><h2 id="contact-title">Let’s create<br />impact together.</h2></div><a className="contact-link" href="mailto:impact@alandga.com">impact@alandga.com <ArrowUpRight /></a></div></section>
+      <section id="contact" className="contact-section" aria-labelledby="contact-title"><div className="site-container contact-inner reveal"><div><Eyebrow>Send us a brief</Eyebrow><h2 id="contact-title">Let’s create<br />impact together.</h2></div><a className="contact-link" href="mailto:impact@alandga.com">impact@alandga.com <ArrowUpRight /></a></div></section>
     </main>
     <footer className="site-footer"><div className="site-container"><div className="footer-top"><div><Brand /><p className="footer-description">Creating knowledge.<br />Connecting possibilities. Making impact.</p></div><nav className="footer-links" aria-label="Footer navigation">{navigation.map((item) => <a key={item.id} href={`#${item.id}`}>{item.label}</a>)}<a href="https://publishplug.com" target="_blank" rel="noopener noreferrer" aria-label="PublishPlug website (opens in a new tab)"><ArrowUpRight size={14} /></a></nav></div><div className="footer-bottom"><span>© 2026 Alandga. All rights reserved.</span><a href="mailto:impact@alandga.com">impact@alandga.com</a><span>Technology. Knowledge. Impact.</span></div></div></footer>
   </div>;
