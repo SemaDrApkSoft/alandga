@@ -92,7 +92,7 @@ function Index() {
     <header className={`site-header${scrolled || menuOpen ? " scrolled" : ""}`}>
       <div className="site-container header-inner"><Brand />
         <nav className="desktop-nav" aria-label="Main navigation">{navigation.map((item) => <a key={item.id} href={`#${item.id}`} className={`nav-link${activeSection === item.id ? " active" : ""}`} aria-current={activeSection === item.id ? "location" : undefined}>{item.label}</a>)}</nav>
-        <Button variant="brand" asChild className="header-cta"><a href="#contact">Get in touch <ArrowUpRight /></a></Button>
+        <Button variant="brand" asChild className="header-cta text-white"><a href="#contact">Get in touch <ArrowUpRight /></a></Button>
         <Button variant="ghost" size="icon" className="mobile-toggle" aria-label={menuOpen ? "Close menu" : "Open menu"} aria-expanded={menuOpen} aria-controls="mobile-navigation" onClick={() => setMenuOpen(!menuOpen)}>{menuOpen ? <X /> : <Menu />}</Button>
       </div>
       {menuOpen && <nav id="mobile-navigation" className="mobile-nav" aria-label="Mobile navigation">{navigation.map((item) => <a key={item.id} className={`nav-link${activeSection === item.id ? " active" : ""}`} href={`#${item.id}`} onClick={() => setMenuOpen(false)}>{item.label}</a>)}</nav>}
@@ -100,10 +100,13 @@ function Index() {
     <main id="main">
       <section className="hero" aria-labelledby="hero-title">
         <div className="site-container hero-inner">
-          <div className="hero-copy"><Eyebrow>Technology. Knowledge. Impact.</Eyebrow>
+          <div className="hero-copy">
+            {/* <Eyebrow>Technology. Knowledge. Impact.</Eyebrow> */}
             <h1 id="hero-title">Knowledge,<br />built to <span>travel.</span></h1>
             <p className="hero-description">Alandga uses technology to create, publish and distribute knowledge — and to turn it into lasting impact.</p>
-            <div className="hero-actions"><Button variant="brand" asChild><a href="#pillars">Explore what we do <ArrowRight /></a></Button><Button variant="editorial" asChild><a href="#publishplug">Meet PublishPlug <ArrowUpRight /></a></Button></div>
+            <div className="hero-actions">
+              <Button variant="brand" asChild className="text-white"><a href="#pillars">Explore what we do <ArrowRight /></a></Button>
+              <Button variant="editorial" asChild><a href="#publishplug">Meet PublishPlug <ArrowUpRight /></a></Button></div>
           </div><ChevronArt />
         </div>
         <div className="site-container hero-bottom"><span>Great ideas deserve to go further.</span><a href="#pillars">DISCOVER ALANDGA <ArrowDown size={13} /></a></div>
@@ -133,7 +136,7 @@ function Index() {
       <section id="publishplug" className="section publish-section" aria-labelledby="publishplug-title"><div className="site-container publish-layout">
         <div className="publish-intro reveal"><Eyebrow>Our platform. Your possibilities.</Eyebrow><h2 id="publishplug-title" className="section-heading">PublishPlug <small>by Alandga</small></h2><p className="section-description">A technology platform for content creation, publishing and marketing. One place to take your knowledge further.</p>
           <div className="product-features">{productFeatures.map(({ title, description, Icon }) => <div className="product-feature" key={title}><Icon /><h3>{title}</h3><p>{description}</p></div>)}</div>
-          <Button variant="brand" asChild className="publish-button"><a href="https://publishplug.com" target="_blank" rel="noopener noreferrer">Visit PublishPlug <ArrowUpRight /></a></Button>
+          <Button variant="brand" asChild className="publish-button text-white"><a href="https://publishplug.com" target="_blank" rel="noopener noreferrer">Visit PublishPlug <ArrowUpRight /></a></Button>
         </div><ProductPreview />
       </div></section>
 

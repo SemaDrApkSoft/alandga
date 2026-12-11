@@ -78,7 +78,7 @@
 .brand-link { display: inline-flex; align-items: center; flex-shrink: 0; }
 .brand-link img { width: 148px; height: 44px; object-fit: contain; }
 .desktop-nav { display: flex; align-items: center; gap: 31px; margin-left: auto; }
-.nav-link { position: relative; font-size: 16px; font-weight: 550; padding-block: 10px; transition: color .2s; }
+.nav-link { position: relative; font-size: 14px; font-weight: 550; padding-block: 10px; transition: color .2s; }
 .nav-link:hover, .nav-link.active { color: var(--orange-ink); }
 .nav-link.active::after { content: ""; position: absolute; height: 2px; bottom: 1px; inset-inline: 0; background: var(--primary); }
 .header-cta { height: 42px; padding-inline: 20px; font-size: 15px; }
@@ -91,7 +91,7 @@
 .eyebrow { display: flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 650; text-transform: uppercase; letter-spacing: .12em; }
 .eyebrow-dot { width: 6px; height: 6px; background: var(--primary); border-radius: 50%; flex-shrink: 0; }
 .hero h1 { margin-top: 27px; font-size: 88px; line-height: 1.065; font-weight: 650; }
-.hero h1 span { color: var(--orange-ink); }
+.hero h1 span { color: var(--primary); }
 .hero-description { font-family: var(--font-serif); max-width: 510px; font-size: 26px; line-height: 1.55; margin-top: 27px; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 33px; }
 .hero-actions a { height: 48px; padding-inline: 21px; font-size: 15px; gap: 18px; }
