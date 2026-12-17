@@ -30,7 +30,7 @@ function Eyebrow({ children }: { children: React.ReactNode }) {
 
 function ProductPreview() {
   return <div className="product-stage reveal">
-    <div className="product-window" aria-label="Illustrative PublishPlug platform preview">
+    <div className="product-window" aria-label="...">
       <div className="browser-chrome"><i /><i /><i /><span>publishplug.com</span></div>
       <div className="mockup-header"><span className="product-name">Publish<span>Plug</span></span><span className="mockup-avatar">A</span></div>
       <div className="mockup-body">
