@@ -41,7 +41,7 @@ function ProductPreview() {
           <div className="mockup-cards"><div className="mockup-cover"><small>KNOWLEDGE COLLECTION</small><strong>A world<br />of ideas.</strong><ArrowUpRight /></div><div className="mockup-cover"><small>NEW PERSPECTIVES</small><strong>Built for<br />what’s next.</strong><ArrowUpRight /></div></div>
         </div>
       </div>
-    </div><span className="product-stage-label">Illustrative platform preview</span>
+    </div><span className="product-stage-label"></span>
   </div>;
 }
 
